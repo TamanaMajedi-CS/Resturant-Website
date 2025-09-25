@@ -1,0 +1,469 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Restaurant Me &amp; You</title>
+    <meta
+      name="description"
+      content="Modern restaurant & bar — menus, locations, private dining, and reservations."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Skip link for accessibility -->
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Utility bar (fixed) -->
+    <div class="utility-bar" role="region" aria-label="Utility">
+      <div class="container">
+        <p>
+          Now taking reservations for the season.
+          <a href="#booking" class="utility-link">Book a table →</a>
+        </p>
+      </div>
+    </div>
+
+    <!-- Header (fixed) -->
+    <header class="site-header" role="banner">
+      <div class="container header-inner">
+        <a class="brand" href="#" aria-label="Home">
+          <span class="brand-mark" aria-hidden="true">R</span>
+          <span class="brand-text">Restaurant Me &amp; You</span>
+        </a>
+
+        <!-- Mobile Nav Toggle (CSS only) -->
+        <input
+          type="checkbox"
+          id="nav-toggle"
+          class="nav-toggle"
+          aria-label="Open menu"
+        />
+        <label
+          for="nav-toggle"
+          class="burger"
+          aria-hidden="true"
+          aria-controls="primary-nav"
+          aria-expanded="false"
+        >
+          <span></span><span></span><span></span>
+        </label>
+
+        <nav id="primary-nav" class="nav" aria-label="Primary">
+          <ul>
+            <li><a href="#menus">Menus</a></li>
+            <li><a href="#locations">Locations</a></li>
+            <li><a href="#private-dining">Private Dining</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#gift-cards">Gift Cards</a></li>
+            <li class="cta"><a href="#booking">Book a Table</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- Hero -->
+      <section class="hero" role="region" aria-label="Hero">
+        <picture>
+         
+          <source media="(min-width: 1024px)" srcset="images/hero-xl.jpg" />
+          <source media="(min-width: 640px)" srcset="images/hero-md.jpg" />
+          <img
+            src="images/hero-sm.jpg"
+            alt="Ambient dining room with warm lighting and cocktails"
+          />
+        </picture>
+        <div class="hero-overlay">
+          <div class="container hero-content">
+            <h1 class="display">Modern Grill, Classic Hospitality</h1>
+            <p>
+              Signature steaks, seasonal plates, and a bar worth lingering at.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#booking">Book a Table</a>
+              <a class="btn btn-ghost" href="#menus">View Menus</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Quick Links / Feature Cards -->
+      <section class="features" aria-label="Highlights">
+        <div class="container grid-3">
+          <a class="card" href="#locations">
+            <img
+              src="images/feature-locations.jpg"
+              alt="Exterior of a city restaurant"
+            />
+            <div class="card-body">
+              <h3>Our Locations</h3>
+              <p>Find your nearest Restaurant Me &amp; You.</p>
+              <span class="chev">Explore</span>
+            </div>
+          </a>
+          <a class="card" href="#menus">
+            <img
+              src="images/feature-menus.jpg"
+              alt="Steak and sides plated neatly"
+            />
+            <div class="card-body">
+              <h3>Menus</h3>
+              <p>From dry-aged cuts to plant-forward plates.</p>
+              <span class="chev">View</span>
+            </div>
+          </a>
+          <a class="card" href="#private-dining">
+            <img
+              src="images/feature-private.jpg"
+              alt="Private dining room set for a group"
+            />
+            <div class="card-body">
+              <h3>Private Dining</h3>
+              <p>Celebrate in style with bespoke hosting.</p>
+              <span class="chev">Enquire</span>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- About / Intro -->
+      <section class="intro">
+        <div class="container intro-inner">
+          <div class="intro-copy">
+            <h2 class="section-title">Welcome</h2>
+            <p>
+              We pair timeless grilling techniques with market-fresh produce and
+              a drinks program built around classics done right. Whether it’s a
+              working lunch, an after-hours martini, or a milestone dinner,
+              we’ve got you covered.
+            </p>
+            <a class="link-arrow" href="#gallery">See the space</a>
+          </div>
+          <div class="intro-media">
+            <img
+              src="images/intro.jpg"
+              alt="Chef finishing a dish at the pass"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- Menus -->
+      <section id="menus" class="menus">
+        <div class="container">
+          <h2 class="section-title">Menus</h2>
+          <div class="menu-grid">
+            <article class="menu-card">
+              <h3>All Day</h3>
+              <ul class="menu-list">
+                <li><span>Chargrilled Ribeye (300g)</span><span>£29</span></li>
+                <li><span>Crab Linguine</span><span>£19</span></li>
+                <li>
+                  <span>Caesar with Grilled Chicken</span><span>£15</span>
+                </li>
+                <li>
+                  <span>Roasted Cauliflower, Chimichurri</span><span>£14</span>
+                </li>
+              </ul>
+              <a class="link-arrow" href="#">Download menu (PDF)</a>
+            </article>
+            <article class="menu-card">
+              <h3>Bar &amp; Drinks</h3>
+              <ul class="menu-list">
+                <li><span>Signature Old Fashioned</span><span>£11</span></li>
+                <li><span>House Martini</span><span>£12</span></li>
+                <li><span>Seasonal Spritz</span><span>£10</span></li>
+                <li><span>Zero-Proof Highball</span><span>£8</span></li>
+              </ul>
+              <a class="link-arrow" href="#">See full list</a>
+            </article>
+            <article class="menu-card">
+              <h3>Set &amp; Sunday</h3>
+              <ul class="menu-list">
+                <li><span>Two-Course Lunch</span><span>£18</span></li>
+                <li><span>Three-Course Dinner</span><span>£24</span></li>
+                <li><span>Sunday Roast</span><span>£21</span></li>
+              </ul>
+              <a class="link-arrow" href="#">Seasonal offers</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Locations -->
+      <section id="locations" class="locations">
+        <div class="container">
+          <h2 class="section-title">Locations</h2>
+          <div class="loc-grid">
+            <article class="loc-card">
+              <img src="images/location-1.jpg" alt="Restaurant in Manchester" />
+              <div class="loc-body">
+                <h3>Manchester</h3>
+                <p>1 Example Street, Manchester M1 2AB</p>
+                <p><a href="tel:+441612223333">+44 (0)161 222 3333</a></p>
+                <div class="loc-actions">
+                  <a class="btn btn-sm" href="#booking">Book</a>
+                  <a class="btn btn-ghost btn-sm" href="#">Directions</a>
+                </div>
+              </div>
+            </article>
+            <article class="loc-card">
+              <img src="images/location-2.jpg" alt="Restaurant in Leeds" />
+              <div class="loc-body">
+                <h3>Leeds</h3>
+                <p>2 Sample Road, Leeds LS1 3CD</p>
+                <p><a href="tel:+441132223333">+44 (0)113 222 3333</a></p>
+                <div class="loc-actions">
+                  <a class="btn btn-sm" href="#booking">Book</a>
+                  <a class="btn btn-ghost btn-sm" href="#">Directions</a>
+                </div>
+              </div>
+            </article>
+            <article class="loc-card">
+              <img src="images/location-3.jpg" alt="Restaurant in Liverpool" />
+              <div class="loc-body">
+                <h3>Liverpool</h3>
+                <p>3 Market Lane, Liverpool L1 1AA</p>
+                <p><a href="tel:+441512223333">+44 (0)151 222 3333</a></p>
+                <div class="loc-actions">
+                  <a class="btn btn-sm" href="#booking">Book</a>
+                  <a class="btn btn-ghost btn-sm" href="#">Directions</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Private Dining -->
+      <section id="private-dining" class="private">
+        <div class="container private-inner">
+          <div class="private-copy">
+            <h2 class="section-title">Private Dining</h2>
+            <p>
+              From boardroom lunches to milestone celebrations, our private
+              rooms seat 10–60 guests with tailored menus and AV on request.
+            </p>
+            <ul class="tick-list">
+              <li>Dedicated event manager</li>
+              <li>Set, à la carte, and canapés</li>
+              <li>Custom wine pairings</li>
+            </ul>
+            <a class="btn" href="#enquiry">Make an Enquiry</a>
+          </div>
+          <div class="private-media">
+            <img
+              src="images/private.jpg"
+              alt="Private dining table with candles"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- Gallery -->
+      <section id="gallery" class="gallery">
+        <div class="container">
+          <h2 class="section-title">Gallery</h2>
+        </div>
+        <div class="gallery-grid">
+          <img src="images/gallery-1.jpg" alt="Grilled steak sliced on board" />
+          <img src="images/gallery-2.jpg" alt="Cocktail close up" />
+          <img src="images/gallery-3.jpg" alt="Dining room booth" />
+          <img src="images/gallery-4.jpg" alt="Chef at the grill" />
+          <img src="images/gallery-5.jpg" alt="Dessert plated beautifully" />
+          <img src="images/gallery-6.jpg" alt="Bar backlit with bottles" />
+        </div>
+      </section>
+
+      <!-- Gift Cards / CTA Band -->
+      <section id="gift-cards" class="cta-band">
+        <div class="container cta-inner">
+          <h2>Gift Cards</h2>
+          <p>Treat someone to steak night, cocktails, or Sunday roast.</p>
+          <a class="btn btn-primary" href="#">Buy a Gift Card</a>
+        </div>
+      </section>
+
+      <!-- Booking & Enquiry Forms -->
+      <section id="booking" class="forms">
+        <div class="container form-grid">
+          <!-- Booking -->
+          <form
+            class="card form"
+            action="#"
+            method="post"
+            aria-labelledby="book-title"
+          >
+            <h2 id="book-title">Book a Table</h2>
+            <label>
+              Location
+              <select name="location" required>
+                <option value="">Select…</option>
+                <option>Manchester</option>
+                <option>Leeds</option>
+                <option>Liverpool</option>
+              </select>
+            </label>
+            <div class="row-2">
+              <label>Date <input type="date" name="date" required /></label>
+              <label>Time <input type="time" name="time" required /></label>
+            </div>
+            <div class="row-2">
+              <label
+                >Guests
+                <input
+                  type="number"
+                  name="guests"
+                  min="1"
+                  max="12"
+                  value="2"
+                  required
+              /></label>
+              <label
+                >Name
+                <input type="text" name="name" placeholder="Full name" required
+              /></label>
+            </div>
+            <label
+              >Email
+              <input
+                type="email"
+                name="email"
+                placeholder="you@example.com"
+                required
+            /></label>
+            <label
+              >Notes
+              <textarea
+                name="notes"
+                rows="3"
+                placeholder="Allergies, occasion, seating preference…"
+              ></textarea>
+            </label>
+            <button class="btn btn-primary" type="submit">
+              Confirm Booking
+            </button>
+            <p class="help">We’ll send a confirmation email shortly.</p>
+          </form>
+
+          <!-- Enquiry -->
+          <form
+            id="enquiry"
+            class="card form"
+            action="#"
+            method="post"
+            aria-labelledby="enq-title"
+          >
+            <h2 id="enq-title">Private Dining Enquiry</h2>
+            <label>
+              Location
+              <select name="pdr-location" required>
+                <option value="">Select…</option>
+                <option>Manchester</option>
+                <option>Leeds</option>
+                <option>Liverpool</option>
+              </select>
+            </label>
+            <div class="row-2">
+              <label
+                >Event Date <input type="date" name="pdr-date" required
+              /></label>
+              <label
+                >Guests
+                <input
+                  type="number"
+                  name="pdr-guests"
+                  min="10"
+                  max="60"
+                  required
+              /></label>
+            </div>
+            <label
+              >Contact Email <input type="email" name="pdr-email" required
+            /></label>
+            <label
+              >Details
+              <textarea
+                name="pdr-details"
+                rows="4"
+                placeholder="Tell us about your event…"
+              ></textarea>
+            </label>
+            <button class="btn" type="submit">Send Enquiry</button>
+          </form>
+        </div>
+      </section>
+
+      <!-- Newsletter -->
+      <section class="newsletter" aria-label="Newsletter signup">
+        <div class="container newsletter-inner">
+          <h2 class="section-title">Stay in the Loop</h2>
+          <form class="nl-form" action="#" method="post">
+            <input
+              type="email"
+              name="newsletter"
+              placeholder="Email address"
+              aria-label="Email address"
+            />
+            <button class="btn btn-primary" type="submit">Subscribe</button>
+          </form>
+          <p class="smallprint">
+            By subscribing you agree to receive updates. Unsubscribe anytime.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <div class="brand-mark" aria-hidden="true">R</div>
+          <p>Modern restaurant &amp; bar — classic hospitality.</p>
+        </div>
+        <div>
+          <h3 class="footer-title">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="#menus">Menus</a></li>
+            <li><a href="#locations">Locations</a></li>
+            <li><a href="#private-dining">Private Dining</a></li>
+            <li><a href="#gift-cards">Gift Cards</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-title">Visit</h3>
+          <ul class="footer-links">
+            <li><a href="#booking">Reservations</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-title">Follow</h3>
+          <ul class="footer-links">
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">TikTok</a></li>
+            <li><a href="#">Facebook</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-base">
+        <div class="container">
+          © <span id="year"></span> Restaurant Me &amp; You. All rights
+          reserved.
+        </div>
+      </div>
+      <script>
+        // Tiny helper for current year in footer (optional)
+        document.getElementById("year").textContent = new Date().getFullYear();
+      </script>
+    </footer>
+  </body>
+</html>
